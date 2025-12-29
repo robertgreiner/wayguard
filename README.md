@@ -115,10 +115,12 @@ In your Waybar config:
 
 ## Icons
 
-| Status | Icon |
-|--------|------|
-| Connected | 󰦝 |
-| Disconnected | 󰦞 |
+| Status | Icon | Description |
+|--------|------|-------------|
+| Connected | 󰦝 | Shield with checkmark |
+| Disconnected | 󰦞 | Shield with X |
+
+*Requires a [Nerd Font](https://www.nerdfonts.com/) to display correctly.*
 
 ## License
 
