@@ -1,0 +1,15 @@
+/* Add to your ~/.config/waybar/style.css */
+
+#custom-vpn {
+  margin-left: 8px;
+  margin-right: 22px;
+}
+
+#custom-vpn.connected {
+  color: #c5d8c5; /* Subtle green - blends with other icons */
+}
+
+#custom-vpn.disconnected {
+  color: #f38ba8; /* Red - Catppuccin */
+  opacity: 0.7;
+}

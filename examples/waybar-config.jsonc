@@ -1,0 +1,21 @@
+// Add to your ~/.config/waybar/config.jsonc
+//
+// 1. Add "custom/vpn" to your modules-right (or wherever you prefer):
+//    "modules-right": ["custom/vpn", "network", "pulseaudio", ...]
+//
+// 2. Add this module configuration:
+
+{
+  "custom/vpn": {
+    "format": "{}",
+    "exec": "~/.config/waybar/scripts/wayguard.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "~/.config/waybar/scripts/wayguard.sh --toggle",
+    "tooltip": true
+  }
+}
+
+// For a different WireGuard interface (e.g., wg1):
+// "exec": "WAYGUARD_INTERFACE=wg1 ~/.config/waybar/scripts/wayguard.sh",
+// "on-click": "WAYGUARD_INTERFACE=wg1 ~/.config/waybar/scripts/wayguard.sh --toggle",
